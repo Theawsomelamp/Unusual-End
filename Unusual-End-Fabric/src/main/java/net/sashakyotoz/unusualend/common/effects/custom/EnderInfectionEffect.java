@@ -30,7 +30,7 @@ public class EnderInfectionEffect extends StatusEffect {
         Random random = world.getRandom();
 
         if (random.nextDouble() < 0.005) {
-            entity.damage(new DamageSource(RegistryEntry.of(new DamageType("infection_damage", 0.0f))), 1);
+            entity.damage(new DamageSource(RegistryEntry.of(new DamageType("infection_damages", 0.25f))), 1);
             world.playSound(null, entity.getX(), entity.getY(), entity.getZ(), SoundEvents.ENTITY_ENDERMITE_HURT, SoundCategory.PLAYERS, 1.0f, 1.0f);
             for (int i = 0; i < 20; ++i) {
                 world.addParticle(ParticleTypes.REVERSE_PORTAL, entity.getParticleX(entity.getWidth()), entity.getRandomBodyY(), entity.getParticleZ(entity.getWidth()), 0.0f, 0.0f, 0.0f);

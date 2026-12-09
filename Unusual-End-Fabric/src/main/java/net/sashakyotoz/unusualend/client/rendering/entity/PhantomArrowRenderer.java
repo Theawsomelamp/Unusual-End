@@ -1,4 +1,4 @@
-package net.sashakyotoz.unusualend.client.entity;
+package net.sashakyotoz.unusualend.client.rendering.entity;
 
 import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.client.render.entity.ProjectileEntityRenderer;

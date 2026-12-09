@@ -1,7 +1,5 @@
 package net.sashakyotoz.unusualend.common.items.custom;
 
-import net.minecraft.advancement.Advancement;
-import net.minecraft.advancement.AdvancementProgress;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.LivingEntity;
@@ -10,12 +8,12 @@ import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.stat.Stats;
 import net.minecraft.world.World;
 import net.sashakyotoz.unusualend.UnusualEnd;
 import net.sashakyotoz.unusualend.common.items.ModItems;
+import net.sashakyotoz.unusualend.common.util.AdvancementHelper;
 
 public class VoidTotemItem extends Item {
     // Note: item is missing linking functionality
@@ -42,14 +40,7 @@ public class VoidTotemItem extends Item {
 
         if (user instanceof PlayerEntity player) {
             player.incrementStat(Stats.USED.getOrCreateStat(this));
-            if (player instanceof ServerPlayerEntity serverPlayer) {
-                Advancement advancement = serverPlayer.server.getAdvancementLoader().get(UnusualEnd.makeID("worse_than_death"));
-                AdvancementProgress progress = serverPlayer.getAdvancementTracker().getProgress(advancement);
-                if (!progress.isDone()) {
-                    for (String criteria : progress.getUnobtainedCriteria())
-                        serverPlayer.getAdvancementTracker().grantCriterion(advancement, criteria);
-                }
-            }
+            AdvancementHelper.grantAdvancement(player, UnusualEnd.makeID("worse_than_death"));
 
             // Doesn't work (technically a faithful port since it also doesn't work on forge)
             if (world.isClient()) {

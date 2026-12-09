@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-19T09:30:06.217868546	Unusual End/Block Loot Tables
+// 1.20.1	2026-12-06T09:53:22.497837376	Unusual End/Block Loot Tables
 7376dd91f7182fc3146f246b93c5de6421dfb069 data/unusualend/loot_tables/blocks/gloopstone_lamp.json
 a18fbfa0ed9b353d9ee47486d9a50598e6e55f0a data/unusualend/loot_tables/blocks/chorus_nest_mosaic_slab.json
 48597d08627a553fd673bbbb1383b325da007379 data/unusualend/loot_tables/blocks/raw_purpur_block_stairs.json
@@ -59,8 +59,8 @@ bb266431672e454222fcfa5a78556f1c6e540bb2 data/unusualend/loot_tables/blocks/phan
 853e99ee8915f9630976e762a90066bf4f0e7743 data/unusualend/loot_tables/blocks/enderblob_moult_bricks.json
 b7a767fa143004925faf798505cd25892c34129d data/unusualend/loot_tables/blocks/spectral_block.json
 a2b9e5b3d431c8f7645d69e3b5b8155d76b792bf data/unusualend/loot_tables/blocks/purpur_grass.json
-9cde53a3d3ec6ae8499bee74a9663a27433f5d61 data/unusualend/loot_tables/blocks/crystal_wall_torch.json
 2de6db2811c400def1373405246e0429a3a22f1e data/unusualend/loot_tables/blocks/gloopy_bush.json
+9cde53a3d3ec6ae8499bee74a9663a27433f5d61 data/unusualend/loot_tables/blocks/crystal_wall_torch.json
 f387aef36582f54b31c7514869b2596a8f01c454 data/unusualend/loot_tables/blocks/polished_purpur_tiles_stairs.json
 a148d147c25036b3c63371cb4d7dfe608f61eff3 data/unusualend/loot_tables/blocks/lens_hardglass.json
 d26e1c9b4e4691530efaa7912d6302b2064da05a data/unusualend/loot_tables/blocks/infested_end_stone.json

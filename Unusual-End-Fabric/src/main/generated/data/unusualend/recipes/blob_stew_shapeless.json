@@ -3,13 +3,13 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "unusualend:end_blob"
-    },
-    {
-      "item": "unusualend:end_blob"
-    },
-    {
       "item": "minecraft:bowl"
+    },
+    {
+      "item": "unusualend:end_blob"
+    },
+    {
+      "item": "unusualend:end_blob"
     }
   ],
   "result": {

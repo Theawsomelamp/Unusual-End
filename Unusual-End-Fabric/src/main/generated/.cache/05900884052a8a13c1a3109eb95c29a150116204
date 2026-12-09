@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-19T09:30:06.209724439	Unusual End/Tags for minecraft:item
+// 1.20.1	2026-12-06T09:53:22.489078877	Unusual End/Tags for minecraft:item
 e137748a2714fcb848b258cca9b0b8859456e479 data/minecraft/tags/items/fence_gates.json
 5ba9e57efa2cab88b7865ea5019eb3e20d561f6a data/c/tags/items/nuggets.json
 07ce66f03475293a15e4b073bc6c75a055f9fe39 data/minecraft/tags/items/wooden_buttons.json
@@ -9,8 +9,8 @@ dfc0e184d3b2f207ebdc280b8982a9524ce68fc5 data/minecraft/tags/items/tools.json
 31cec945a28d9ad6dc9ecb4183a04103aa90f5b7 data/minecraft/tags/items/arrows.json
 504280cdf24587065759c30f1bc23505abdfdbcd data/minecraft/tags/items/music_discs.json
 7e096c5ee0f8c968398dba8ddd8f99bac5e3a8a4 data/minecraft/tags/items/shovels.json
-8ed3abbd08f9af34cd00f61d1e0338b7b571ca3c data/unusualend/tags/items/enderling_mask.json
 77c99d5641951a257ad9c796b8714aa05a07729c data/minecraft/tags/items/swords.json
+8ed3abbd08f9af34cd00f61d1e0338b7b571ca3c data/unusualend/tags/items/enderling_mask.json
 54655344af18f5749954a5bd12fb4c20ecf31a3c data/minecraft/tags/items/wooden_doors.json
 9fb73d6fafbe865330c0eae3ac81b206571f72d0 data/minecraft/tags/items/wooden_pressure_plates.json
 642e0228df5802d56be163eed353a099fbd120d4 data/minecraft/tags/items/trim_materials.json
@@ -21,8 +21,8 @@ b020d9a498566f977acdfc6fca94b1482a44d437 data/minecraft/tags/items/planks.json
 642e0228df5802d56be163eed353a099fbd120d4 data/minecraft/tags/items/beacon_payment_items.json
 c5ca6f7e0415dc00ca45336e0564ecc6a8471500 data/c/tags/items/shields.json
 f2b086954f166310db684393c3f8464772009bfd data/minecraft/tags/items/wooden_slabs.json
-7e25735b6276bd81260d998028272bbf0e9d1884 data/c/tags/items/gems.json
 bf7792abb378658bf08498fbfe29945f1b21a549 data/minecraft/tags/items/pickaxes.json
+7e25735b6276bd81260d998028272bbf0e9d1884 data/c/tags/items/gems.json
 952d1080dcb11ea81c453a8874e64c370ea3d8c5 data/minecraft/tags/items/logs.json
 b2b4536e518655db699c09f7f59f3213f311afea data/minecraft/tags/items/axes.json
 a8ec46c3ccd7584917032c7ce9ed125e46947f6e data/c/tags/items/ender_pearls.json

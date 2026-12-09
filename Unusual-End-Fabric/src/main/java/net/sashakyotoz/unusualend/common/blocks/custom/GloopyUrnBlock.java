@@ -1,17 +1,15 @@
 package net.sashakyotoz.unusualend.common.blocks.custom;
 
-import net.minecraft.advancement.Advancement;
-import net.minecraft.advancement.AdvancementProgress;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.ShapeContext;
 import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockView;
 import net.minecraft.world.World;
 import net.sashakyotoz.unusualend.UnusualEnd;
+import net.sashakyotoz.unusualend.common.util.AdvancementHelper;
 
 public class GloopyUrnBlock extends WaterloggableHorizontalFacingBlock {
     public GloopyUrnBlock(Settings settings) {
@@ -26,14 +24,7 @@ public class GloopyUrnBlock extends WaterloggableHorizontalFacingBlock {
 
     @Override
     public void onBreak(World world, BlockPos pos, BlockState state, PlayerEntity player) {
-        if (player instanceof ServerPlayerEntity serverPlayer) {
-            Advancement advancement = serverPlayer.server.getAdvancementLoader().get(UnusualEnd.makeID("break_gloopy_urn"));
-            AdvancementProgress progress = serverPlayer.getAdvancementTracker().getProgress(advancement);
-            if (!progress.isDone()) {
-                for (String criteria : progress.getUnobtainedCriteria())
-                    serverPlayer.getAdvancementTracker().grantCriterion(advancement, criteria);
-            }
-        }
+        AdvancementHelper.grantAdvancement(player, UnusualEnd.makeID("break_gloopy_urn"));
         super.onBreak(world, pos, state, player);
     }
 }

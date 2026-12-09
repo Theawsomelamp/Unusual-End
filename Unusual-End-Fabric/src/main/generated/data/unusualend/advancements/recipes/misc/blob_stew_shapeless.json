@@ -34,8 +34,8 @@
   },
   "requirements": [
     [
-      "has_end_blob",
       "has_bowl",
+      "has_end_blob",
       "has_the_recipe"
     ]
   ],

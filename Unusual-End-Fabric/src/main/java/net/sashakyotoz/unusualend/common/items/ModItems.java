@@ -13,6 +13,7 @@ import net.minecraft.item.*;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.ItemTags;
 import net.minecraft.registry.tag.TagKey;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
@@ -21,6 +22,7 @@ import net.minecraft.util.Rarity;
 import net.sashakyotoz.unusualend.UnusualEnd;
 import net.sashakyotoz.unusualend.common.ModRegistry;
 import net.sashakyotoz.unusualend.common.effects.ModEffects;
+import net.sashakyotoz.unusualend.common.entity.ModEntities;
 import net.sashakyotoz.unusualend.common.items.custom.*;
 import net.sashakyotoz.unusualend.common.misc.ModSounds;
 
@@ -159,4 +161,12 @@ public class ModItems {
             new MusicDiscItem(3, ModSounds.MUSIC_DISC_FLYING_SHIPS, new FabricItemSettings().rarity(Rarity.RARE), 195)).model(Models.GENERATED).tag(ItemTags.MUSIC_DISCS).build();
     public static final Item MUSIC_DISC_QUEEN = ModRegistry.ofItem("music_disc_queen",
             new MusicDiscItem(0, ModSounds.MUSIC_DISC_QUEEN, new FabricItemSettings().rarity(Rarity.RARE), 190)).model(Models.GENERATED).tag(ItemTags.MUSIC_DISCS).build();
+    public static final Item ENDER_FIREFLY_BUCKET = ModRegistry.ofItem("ender_firefly_bucket",
+            new CapturedEntityItem(ModEntities.ENDER_FIREFLY, SoundEvents.ENTITY_ENDERMITE_AMBIENT, Items.BUCKET, new FabricItemSettings().maxCount(1))).model(Models.GENERATED).build();
+    public static final Item ENDER_BLOB_SPAWN_EGG = ModRegistry.ofItem("ender_blob_spawn_egg",
+            new SpawnEggItem(ModEntities.ENDER_BLOB, -13295268, -16777216, new FabricItemSettings())).build();
+    public static final Item UNDEAD_ENDERLING_SPAWN_EGG = ModRegistry.ofItem("undead_enderling_spawn_egg",
+            new SpawnEggItem(ModEntities.UNDEAD_ENDERLING, -16777216, -6750055, new FabricItemSettings())).build();
+    public static final Item ENDER_FIREFLY_SPAWN_EGG = ModRegistry.ofItem("ender_firefly_spawn_egg",
+            new SpawnEggItem(ModEntities.ENDER_FIREFLY, -6590274, -2699937, new FabricItemSettings())).build();
 }
